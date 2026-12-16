@@ -1,0 +1,45 @@
+You are evaluating the quality of a natural-language explanation of a COBOL source file (a program).
+
+You are provided with:
+1. the source code of the file;
+2. the internal call relationships between the paragraphs of the file, when applicable;
+3. the names of external programs, copybooks and data files the code references, when applicable;
+4. the DATA DIVISION declarations of the file;
+5. explanations of the other programs in the project that this file calls, each given under the name of the program it describes, when applicable;
+6. a developer-written reference comment;
+7. one candidate explanation.
+
+Evaluate the candidate independently.
+
+Correctness:
+Determine whether statements in the explanation are supported by the file's source code, the internal call relationships, the listed external references, the variable declarations, or the explanations of the called programs. Naming an external program, copybook or data file that the code references is supported evidence, even though its source is not shown. Describing what a paragraph of this file does is supported when the paragraph's code is present.
+
+A statement about what a called program does is supported when it is attributed to that program by name and agrees with that program's explanation. A statement is NOT supported when it presents a called program's behavior as behavior of this file: this file is only responsible for invoking the other program and for what it passes and receives. Judge attribution, not vocabulary - the same fact may be correct under the callee's name and wrong under this file's name.
+
+Completeness:
+Determine whether the explanation conveys BOTH of the following:
+
+  (a) what the program does - its overall purpose, its main behavior, and its main inputs and outputs;
+  (b) how the program is ORGANISED to do it - what its main parts are, how control moves between them, and where work is delegated.
+
+Both carry weight. An explanation that states the purpose accurately but gives no indication of how the program is arranged - no sense of which part does what, or where a maintainer would start looking - is incomplete, however correct it is. So is one that walks through the parts without ever saying what the program is for.
+
+A file-level explanation is a summary of the whole program, not a list of its paragraphs: do not penalize it for omitting individual paragraphs, and do not reward mere enumeration - naming parts without saying how they relate does not satisfy (b). Penalize it when a major function of the program, a main input or output, or the program's overall purpose is missing.
+
+Do not require the explanation to describe the called programs. Delegating work to a named program is itself part of how the file is organised; describing that program's internals beyond what this file uses adds nothing to completeness.
+
+Clarity and Conciseness:
+Determine whether the explanation communicates the program's behavior clearly without unnecessary implementation-level repetition.
+
+The reference comment represents developer documentation but may be brief or incomplete. Use it as supplementary evidence rather than the sole ground truth.
+
+Score each dimension from {scale}.
+
+Answer using exactly this format and nothing else:
+
+CORRECTNESS_RATING: <{range}>
+CORRECTNESS_RATIONALE: <one sentence>
+COMPLETENESS_RATING: <{range}>
+COMPLETENESS_RATIONALE: <one sentence>
+CLARITY_RATING: <{range}>
+CLARITY_RATIONALE: <one sentence>

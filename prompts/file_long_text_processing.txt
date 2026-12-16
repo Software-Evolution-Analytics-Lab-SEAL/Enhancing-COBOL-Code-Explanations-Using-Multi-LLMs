@@ -1,0 +1,22 @@
+Produce a file-level explanation of a COBOL program from the explanations of its individual {unit_word}s.
+
+Program ID: {program_id}
+File name: {filename}
+
+<Functions>
+{function_explanations}
+</Functions>
+
+<Relationship>
+{relationships}
+</Relationship>
+
+<Variable>
+{variables}
+</Variable>
+
+<CalledPrograms>
+{called_programs}
+</CalledPrograms>
+
+Using the call relationships to understand how the parts fit together, the variable declarations to identify the data being processed, and the called programs to say what this file obtains or accomplishes by invoking them, write a single paragraph describing the purpose and overall functionality of this file. Do not present the internal behaviour of a called program as behaviour of this file.

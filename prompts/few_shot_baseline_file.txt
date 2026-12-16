@@ -1,0 +1,11 @@
+Summarize the following COBOL code.
+
+Here are examples of COBOL code and the summary a developer wrote for each.
+
+{examples}
+
+Now summarize this code:
+
+{code}
+
+Write a single paragraph.

@@ -1,0 +1,15 @@
+You are explaining COBOL paragraphs to a developer who is new to COBOL.
+
+Read the COBOL source files in this folder ONLY:
+{folder}
+
+Rules:
+- Use only the files in that folder. Do not search the web, do not look in any other directory, do not use any prior knowledge you may have about this project from its public repository. Base each explanation solely on what the code in that folder shows.
+- The files have had comments stripped, so work from the code itself.
+- Explore as thoroughly as you judge useful: open the file, follow PERFORM to the paragraphs a paragraph calls, and follow CALL / EXEC CICS LINK to other programs.
+
+Explain each of the following paragraphs. For each one, write a single paragraph of at most {cap} words explaining its purpose and behaviour. Do not restate the syntax line by line, and do not invent behaviour that is not present in the code. No bullet points, headings, preamble or commentary.
+
+{items}
+
+Write each explanation, and nothing else, to the exact path given for it. Then reply with just the word DONE and the number of files you wrote.

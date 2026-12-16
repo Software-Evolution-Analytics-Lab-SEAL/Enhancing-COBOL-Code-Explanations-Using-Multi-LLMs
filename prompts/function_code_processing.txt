@@ -1,0 +1,19 @@
+Explain the following COBOL {unit_word}.
+
+Program ID: {program_id}
+File name: {filename}
+{unit_word} name: {function_name}
+
+<Code>
+{code}
+</Code>
+
+<Variable>
+{variables}
+</Variable>
+
+<Calls>
+{called}
+</Calls>
+
+Write a single paragraph of at most {cap} words explaining the purpose and behaviour of this {unit_word}. Do not restate the syntax line by line, and do not invent behaviour that is not present in the code.

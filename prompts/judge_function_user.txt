@@ -1,0 +1,14 @@
+# Target {unit_word} source code
+{code}
+
+# Called {unit_word} source code
+{called_code}
+
+# Variable declarations
+{variables}
+
+# Developer reference comment
+{reference}
+
+# Candidate explanation
+{summary}

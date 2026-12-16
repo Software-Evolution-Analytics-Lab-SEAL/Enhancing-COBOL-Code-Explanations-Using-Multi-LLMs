@@ -1,0 +1,12 @@
+Summarize the following COBOL code. This COBOL file's name is {filename} and its program ID is {program_id}.
+
+{code}
+
+The following information about this code may help you.
+
+Explanations of the other programs this code calls:
+{called_programs}
+
+Integrate this information into the summary rather than appending it as a separate statement. At each point where this program transfers control to one of these programs, identify the invoked program and the operation it performs on this program's behalf, including the data passed to it and the result returned. Attribute each behaviour to the program that implements it by name: behaviour implemented in an invoked program is not behaviour of this program, which is responsible only for the invocation and for the data it supplies and consumes.
+
+Write a single paragraph describing the purpose and overall functionality of this file, including the operations it delegates to the programs it invokes.

@@ -1,0 +1,20 @@
+# File source code
+{code}
+
+# Internal paragraph call relationships
+{relationships}
+
+# External programs, copybooks and data files referenced
+{external}
+
+# Variable declarations
+{variables}
+
+# Explanations of the other programs this file calls
+{called_programs}
+
+# Developer reference comment
+{reference}
+
+# Candidate explanation
+{summary}

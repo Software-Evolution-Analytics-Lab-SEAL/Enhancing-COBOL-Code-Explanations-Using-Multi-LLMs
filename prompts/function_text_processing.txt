@@ -1,0 +1,17 @@
+You will be given an explanation of a COBOL {unit_word} (<Main>) and explanations of the {unit_word}s it calls (<Term>).
+
+Keep everything <Main> says. Every operation it describes must still be described in your output. Do not summarise it or drop details to make room.
+
+Wherever <Main> refers to a called {unit_word} by name, KEEP the name and add a short description of what it does, taken from <Term>. For example, write "performs WEBHOME-ERROR, which writes an error message and ends the transaction".
+
+Every claim must be traceable either to this {unit_word}'s own behaviour or to a named called {unit_word}.
+
+<Main>
+{main_explanation}
+</Main>
+
+<Term>
+{term_explanations}
+</Term>
+
+Write a single paragraph. Aim for at most {cap} words, but never drop content from <Main>.

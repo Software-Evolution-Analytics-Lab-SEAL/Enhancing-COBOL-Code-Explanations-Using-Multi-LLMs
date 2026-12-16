@@ -1,0 +1,5 @@
+Summarize the following COBOL code. This COBOL file's name is {filename} and its program ID is {program_id}.
+
+{code}
+
+Write a single paragraph.

@@ -1,0 +1,168 @@
+project,readme_reference
+IBM_example-health-apis,"# z/OS Connect Enterprise Edition & API Connect Code Pattern for Example Health
+
+This code pattern shows you how to expose data from a Db2 database and a CICS application through z/OS Connect Enterprise Edition and then create APIs to access that data with API Connect.
+
+This work was done as part of the Example Health set of code patterns, which demonstrate how cloud technology can access data stored on z/OS Systems. We needed a way to access the large amounts of data stored on a Db2 database and a CICS application. We used z/OS Connect Enterprise Edition and API Connect to expose the data through REST APIs. z/OS Connect Enterprise Edition provides a single, common way to unleash your existing market-differentiating assets on IBM with RESTful APIs. API Connect allows automated API creation, simple discovery of assets, self-service access for developers, and built-in security and governance. z/OS Connect Enterprise Edition was used first to expose the data from Db2 and CICS as REST APIs. Then API Connect was used to create a way for developers to easily access the APIs through an intuitive portal.
+
+**This code pattern is for people with an intermediate level understanding and experience working with Z Systems, z/OS and Eclipse tools like IBM Explorer for z/OS.**
+
+When the reader has completed this code pattern, they will understand how to:
+
+- Use z/OS Connect Enterprise Edition to expose CICS Application(s) and Db2 Data with REST APIs
+- Use API Connect to manage your APIs and create a portal for developers to access them
+
+If you have any questions please email **Kenishia Callaway** at: **kenishia@us.ibm.com**"
+cicsdev_cics-async-api-credit-card-application-example,"# CICS Asynchronous API Credit Card Application Example
+
+This example has two parent programs: `SEQPNT` and `ASYNCPNT`. `SEQPNT` runs our
+credit check application in a traditional sequential manner, while `ASYNCPNT`
+runs the same application using the new CICS Asynchronous API commands.
+
+Both programs can be run from a CICS terminal screen or from a web
+service. Using the terminal screen requires less set up, and you can see the
+progress of the application over time, but running from a web service exposes
+more of the data being passed between parent and child tasks via CICS
+channels. This readme covers the terminal screen invocation.
+
+Note: Also included in the source are CICS bundles with all the definitions you
+need to get up and running quickly if you're comfortable with bundles."
+cicsdev_cics-async-api-redbooks,"# CICS Asynchronous API Redbooks Examples
+
+This repository holds example applications and code related to the IBM
+Redbooks publication [_IBM CICS Asynchronous API: Concurrent
+Processing Made Simple_][book]. For more detail see the readme for the
+particular example.
+
+## Examples
+
+### [Web banking](web-banking/)
+Have a parent program coordinate the fetching of the account holder's
+name, along with their current and other accounts. If time allows,
+fetch a loan rate specific for that customer. Use the CICS
+asynchronous API to perform these activities concurrently."
+cicsdev_cics-banking-sample-application-cbsa,"The **C**ICS **B**ank **S**ample **A**pplication (CBSA) is an application which simulates the operation of a bank, from the point of view of the Bank Teller. CBSA has multiple uses 
+here are a few examples:
+  - CBSA can be used as a teaching/learning aid, as all source code is provided. It demonstrates how various technologies can be integrated together; CICS, COBOL, BMS, Db2, SQL, Java, Liberty, Spring Boot etc. 
+  - CBSA provides an example of a traditionally written CICS application that has been extended over time, and is structured in a way that is recognisable to most CICS TS customers - so 
+    it can be used a conversation piece for discussions around the application development lifecycle.
+  - CBSA can be used straight out of the box for testing purposes. For example: the testing of CICS interactions, or for testing verification/validation/interaction of IBM and vendor tool offerings.
+  - CBSA can be used as the building block for application modernisation conversations."
+cicsdev_cics-genapp,"# General insurance application (GenApp) for IBM CICS TS
+
+This GitHub repository contains the code originally distributed by the
+IBM SupportPac CB12 (now removed).
+The repository demonstrates application modernization for IBM CICS Transaction Server for
+z/OS (CICS TS), by modeling a general insurance application.
+
+## Application description
+
+The primary purpose of this repository is to demonstrate application modernization, by providing a general insurance
+application (known as GenApp) for IBM CICS Transaction Server for z/OS (CICS TS). GenApp has been developed in-house by
+the IBM Hursley CICS Development team to help with their testing of new CICS releases.
+
+GenApp is designed to exercise various components of CICS TS; containing functions to insert, query, and delete policy
+information. In its original form GenApp is driven using 3270 input, where the insurance policy information is stored
+in an IBM Db2 database.
+
+GenApp illustrates how a 3270-based 'green screen' application can be transformed to use many of the rich features and
+functions of the newer releases of CICS TS.
+
+### GenApp base ([base/](base/README.md))
+
+The general insurance application is a working COBOL application that you can use to try out different features of CICS,
+including modernizing applications."
+debinix_openjensen,"
+### An exercise in COBOL, embedded SQL, CGI and application integration
+
+This is the repository for a project with the objective to create a web application
+based on COBOL, a relational database back-end and front-end based on php.
+
+The [web application](http://mc-butter.se/index.php) can only be viewed
+from school and from members IP addresses due to firewall settings."
+ibmdbbdev_Samples,"# Samples for IBM Dependency Based Build
+
+### Hello World First Script  
+Example Hello world program and build script created with hard coded values to show the simpliest form of using DBB to build z/OS programs.
+
+### Mortgage Application
+Example application in COBOL as well as the build scripts to build it.  This is the most complex of the samples, it includes integration with Urban Code Deploy for deployment, as well as externally customizable settings for build related properties.
+
+### Extend Migration 
+A sample to detect possible round-trip encoding issues.
+
+### Extend Build Report
+A sample showing how to extend Build Report to display Git hash value for each file.
+
+### Support Running MVSJob in Multi-Thread
+A sample showing how to convert a simple script to run MVSJob in parallel."
+meyfa_CobolCraft,"A Minecraft server written in COBOL. It supports Minecraft 1.21.4.
+
+The following features are already implemented:
+  - infinite terrain generation and dynamic chunk loading
+  - persisting world and player data to disk
+  - support for Minecraft's file formats (import existing worlds)
+  - multiplayer (configurable number of concurrent players)
+  - ping/server status (i.e., show as online in the server list)
+  - breaking and placing blocks, with auto-generated loot table code
+  - block interaction (right-clicking, e.g., to open doors)
+  - player inventory
+  - crafting, both 2x2 and 3x3
+  - item entities and item pickup
+  - chat
+  - commands (in-game and via an interactive console)
+  - configuration via server.properties
+  - whitelist (persistent; stored in whitelist.json)
+  - extremely basic block/player collision and entity physics
+  - fall damage and void damage, dying, and respawning
+
+Blocks with multiple states, orientations, or interactive blocks require large amounts of specialized code to make them behave properly, and many of these are not yet supported. Working blocks include: torches, slabs, stairs, rotated pillars (e.g. logs), buttons (non-interactive), doors, trapdoors, beds, and signs.
+
+COBOL source code is primarily located in the src/ directory, with src/main.cob being the entrypoint. src/server.cob contains the server startup code and the game logic. There is also a code generator (itself written in COBOL) that generates additional source code from JSON data like Minecraft's default datapack. C++ sources are used to interface with the operating system in ways that are not feasible in COBOL, such as low-level TCP socket management, precise timing, or process signal handling.
+
+The official Minecraft server and client applications contain large amounts of data such as block, item, and entity types, biomes, protocol IDs for packets, tags, recipes, and loot tables. This data is extracted as JSON and used at compile-time to automatically generate COBOL code, such as for block loot tables, and at runtime to load the data into memory. A custom-built generic JSON parser written in COBOL is used for both tasks.
+
+Unit tests use a custom copybook-based testing framework that tracks test suites, units, and assertions and provides a summary at the end of the run, mainly to test encoding and decoding of JSON and binary data.
+"
+shamrice_COBOL-Guest-Book-Webapp,"# COBOL Guest Book WebApp
+A simple website guest book demonstration written in GnuCOBOL
+
+*Note:* This project was created for the sole purpose of demonstrating a way to use GnuCOBOL to
+create a web application that interacts with a database. As with any internet
+facing web site, there are security risks. This code makes almost no
+attempt to mitigate these risks and care should be taken before using the source
+code in this repo in a live environment."
+shamrice_COBOL-RSS-Reader,Console RSS reader application written in GnuCOBOL
+shamrice_COBOL-Roguelike,"# COBOL Roguelike
+
+This is a current work in progress. More of a sandbox of ideas of creating a tile based console game using GnuCOBOL. 
+
+The title of ""Rogue-ish"" would probably fit better as the levels are created using the level editor instead of procedurely generated like in a true roguelike game. "
+walmartlabs_zECS,"# Synopsis
+
+Enterprise Caching System (zECS) is a cloud enabled distributed key/value pair caching service in the z/OS environment. Very high performing and high available system used to store text or binary content. Single instances can be shared by multiple clients or unique instances can be defined for each individual client. 
+
+- L2 Distributed write thru cache to persistent disk
+- Key/Value structure
+  - Key can be from 1 to 255 bytes
+  - Key names are case sensitive, ""Rangers"" is different than ""rangers"".
+  - Key cannot contain embedded spaces.
+  - Value can be from 1 byte to 3.2 Megabytes
+  - Both text and binary data values are accepted.
+- HTTP/HTTPS transmission depending on if data is needing to be secured in transit
+- Transactional based system (geared for high volume I/O)
+- Basic authentication access (RACF security) for CRUD operations
+- ACID compliant (Atomic, Consistent, Isolation, Durable)
+- RESTful service supporting:
+  - GET:    Retrieve key/value
+  - POST:   Writes key/value to instance, creates new keys and updates existing key values.
+  - PUT:    Writes key/value to instance, creates new keys and updates existing key values.
+  - DELETE: Delete a key/value from the instance
+- Built-in expiration process.
+- Clear entire cache instance with single request
+- Six Sigma Availablility:
+  - Active/Single (High Availability at a single data center)
+  - Active/Standby (High Availability across multiple data centers)
+  - Active/Active (Continuous Availability across multiple data centers)
+  
+As part of the product there is a built-in expiration process that runs automatically in the background. Refer to the installation instructions on setting up zECS instances. Expiration process continually scans the zECS data looking for keys that have expired and removes them. There are no additional web service calls required to initiate or trigger this component. Based on max time to live values, keys will never live more than 24 hours."

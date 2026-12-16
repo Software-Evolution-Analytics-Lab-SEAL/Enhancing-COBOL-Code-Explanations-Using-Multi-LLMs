@@ -1,0 +1,55 @@
+COBOL construct reference (based on the IBM Enterprise COBOL and CICS documentation)
+
+Data and assignment
+- MOVE A TO B: copies the value of A into B; A keeps its value. MOVE A TO B C copies A into both.
+- INITIALIZE X: resets every field of record X to zero (numeric fields) or spaces (text fields).
+- COMPUTE X = expression: evaluates the arithmetic expression and stores the result in X.
+- ADD A TO B: adds A to B and stores the result in B. ADD A TO B GIVING C stores A + B in C instead.
+- SUBTRACT A FROM B: subtracts A from B and stores the result in B.
+- MULTIPLY / DIVIDE: multiply or divide and store the result, in the same pattern as ADD.
+- SET I UP BY 1: increases index I by one. SET FLAG TO TRUE: makes the level-88 condition FLAG true.
+- STRING A B DELIMITED BY SIZE INTO C: joins A and B and stores the text in C.
+- Level numbers (01, 05, 10 ...): a 01 item is a record; higher numbers are fields nested inside it.
+- PIC 9(n): a number of n digits. PIC X(n): text of n characters. Level 88: a named condition on a value.
+
+Control flow
+- A paragraph is a named block of statements ending at the next paragraph name; it takes no parameters and works on shared variables.
+- PERFORM X: runs paragraph X and then continues with the next statement.
+- PERFORM X THRU Y: runs every paragraph from X to Y in source order, then returns.
+- PERFORM X UNTIL C: tests C first and runs X repeatedly while C is false.
+- PERFORM X WITH TEST AFTER UNTIL C: runs X at least once and repeats it until C is true.
+- PERFORM X VARYING I FROM 1 BY 1 UNTIL C: runs X repeatedly, starting I at 1 and adding 1 after each run, until C is true.
+- PERFORM X N TIMES: runs X N times.
+- IF ... ELSE ... END-IF: runs one branch depending on the condition. A period also ends an IF.
+- EVALUATE X WHEN A ... WHEN OTHER ...: runs the branch whose value matches X, or the WHEN OTHER branch.
+- GO TO X: jumps to paragraph X and does not return.
+- EXIT: does nothing; it marks the end point of a paragraph, often the target of PERFORM ... THRU.
+- GOBACK: returns control to the calling program. STOP RUN: ends the whole run unit.
+
+Programs, copybooks and files
+- CALL 'P' USING A B: runs the separate program P, which can read and change A and B.
+- COPY NAME: inserts the shared source text of copybook NAME, usually record definitions.
+- OPEN / CLOSE file: makes a file available for reading or writing / releases it.
+- READ file INTO R AT END ...: reads the next record into R; the AT END branch runs when no record is left.
+- WRITE R: adds record R to the file. REWRITE R: replaces the record last read.
+
+Embedded SQL
+- EXEC SQL ... END-EXEC: runs the enclosed SQL statement against a DB2 database.
+- SELECT ... INTO :V: reads one row and stores the columns in host variables such as V.
+- INSERT / UPDATE / DELETE: adds, changes or removes table rows.
+- DECLARE / OPEN / FETCH / CLOSE cursor: reads a set of rows one at a time.
+- SQLCODE after a statement: 0 means success, 100 means no row was found, a negative value means an error.
+
+CICS (online transaction processing)
+- EXEC CICS ... END-EXEC: asks the CICS transaction server to perform a service.
+- LINK PROGRAM(P) COMMAREA(C): runs program P, passing it the communication area C, and waits for it to finish.
+- XCTL PROGRAM(P): transfers control to program P and does not return.
+- RETURN: ends the current program and returns control to CICS or to the program that linked to it.
+- READ / WRITE / REWRITE / DELETE FILE(F): reads, adds, replaces or removes a record in the keyed file F.
+- SEND MAP / RECEIVE MAP: shows a screen to the user / reads the user's input from a screen.
+- WEB RECEIVE / WEB SEND: reads an incoming HTTP request / sends an HTTP response.
+- GETMAIN / FREEMAIN: obtains / releases working storage.
+- ENQ / DEQ: locks / unlocks a named resource so that only one task uses it at a time.
+- ASKTIME / FORMATTIME: gets the current time / formats it as a date or time.
+- ABEND: ends the task abnormally with an error code.
+- RESP(R): stores the result code of the command in R instead of raising an error. NOHANDLE: ignores errors.

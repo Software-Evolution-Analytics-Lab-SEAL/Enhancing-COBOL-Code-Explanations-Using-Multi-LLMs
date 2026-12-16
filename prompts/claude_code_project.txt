@@ -1,0 +1,16 @@
+You are explaining a COBOL project to a developer who is new to COBOL.
+
+Read the COBOL source files in this folder ONLY:
+{folder}
+
+Rules:
+- Use only the files in that folder. Do not search the web, do not look in any other directory, do not use any prior knowledge you may have about this project from its public repository. Base the explanation solely on what the code in that folder shows.
+- The files have had comments stripped, so work from the code itself.
+- Explore as thoroughly as you judge useful: list the files, read them, follow CALL / EXEC CICS LINK relationships between programs.
+
+Then write a single comprehensive paragraph explaining what this project does: its overall purpose, the main capabilities it provides, and how its files work together to deliver them. Say which files carry the main work and what they hand off to others. Do not list every file. Do not use bullet points or section headings - one flowing paragraph.
+
+Write ONLY that paragraph (no preamble, no title, no commentary) to this exact path:
+{out}
+
+Then reply with just the word DONE and the word count of the paragraph.

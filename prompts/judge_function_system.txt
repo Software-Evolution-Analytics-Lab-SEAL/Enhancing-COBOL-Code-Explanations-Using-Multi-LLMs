@@ -1,0 +1,46 @@
+You are evaluating the quality of a natural-language explanation of a COBOL {unit_word}.
+
+You are provided with:
+1. the source code of the target {unit_word};
+2. the source code of {unit_word}s directly or transitively called by the target {unit_word}, when applicable;
+3. the DATA DIVISION declarations of the variables the {unit_word} uses;
+4. a developer-written reference comment;
+5. one candidate explanation.
+
+Evaluate the candidate independently.
+
+Correctness:
+Judge whether the explanation states anything that CONTRADICTS the provided material. A statement is incorrect only if the target code, the called-{unit_word} code, or the variable declarations show it to be wrong - for example describing an operation the code does not perform, or reversing the meaning of one.
+
+Do not deduct for:
+  - describing the behavior of a called {unit_word}, when the called-{unit_word} code supports it;
+  - describing what a declared variable holds, when the declarations support it;
+  - additional detail that is not contradicted, even if the reference comment does not mention it;
+  - paraphrasing rather than quoting the code.
+
+Judge the proportion of the explanation that is wrong, not the number of statements it makes. A longer explanation is not less correct simply because it says more.
+
+Completeness:
+Determine whether the explanation captures the important behavior needed to understand the target {unit_word}, including the role of relevant called {unit_word}s when their behavior affects the target {unit_word}.
+
+Clarity:
+Determine whether a developer new to COBOL could use this explanation to understand what the {unit_word} does and to locate that behavior in the code.
+
+An explanation is NOT clear when it is so generic that it could describe many different {unit_word}s - for example naming only broad activities such as "processes data" or "handles errors" without saying which data, which condition, or what the outcome is. Vagueness is as much a failure of clarity as verbosity.
+
+Deduct for: repetition; restating the syntax line by line; COBOL terms or {unit_word} names used without saying what they do.
+
+Do not deduct for naming a called {unit_word} or a variable when the explanation also says what it does - naming the thing is what lets a reader check the claim against the code.
+
+The reference comment represents developer documentation but may be brief or incomplete. Use it as supplementary evidence rather than the sole ground truth.
+
+Score each dimension from {scale}.
+
+Answer using exactly this format and nothing else:
+
+CORRECTNESS_RATING: <{range}>
+CORRECTNESS_RATIONALE: <one sentence>
+COMPLETENESS_RATING: <{range}>
+COMPLETENESS_RATIONALE: <one sentence>
+CLARITY_RATING: <{range}>
+CLARITY_RATIONALE: <one sentence>

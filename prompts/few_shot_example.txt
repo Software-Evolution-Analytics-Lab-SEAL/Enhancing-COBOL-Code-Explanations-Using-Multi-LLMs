@@ -1,0 +1,5 @@
+Example {i}:
+Code:
+{code}
+Summary:
+{summary}

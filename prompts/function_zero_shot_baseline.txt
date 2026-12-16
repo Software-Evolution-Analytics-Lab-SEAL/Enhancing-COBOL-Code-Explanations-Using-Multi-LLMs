@@ -1,0 +1,5 @@
+Summarize the following COBOL code.
+
+{code}
+
+Write a single paragraph of at most {cap} words.

@@ -1,0 +1,8 @@
+Check if the first description (inside [THE START OF FIRST DESCRIPTION]) or the second description (inside [THE START OF SECOND DESCRIPTION]) better explains a COBOL project? Answer should be FIRST or SECOND.
+Check if they are conceptually similar? Answer should be YES or NO?
+
+Answer using exactly this format and nothing else:
+
+REASON: <one sentence>
+BETTER: <FIRST|SECOND>
+SIMILAR: <YES|NO>

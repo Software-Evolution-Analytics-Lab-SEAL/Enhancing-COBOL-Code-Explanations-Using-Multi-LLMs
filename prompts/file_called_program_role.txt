@@ -1,0 +1,5 @@
+Below is an explanation of a COBOL program named {program_id}.
+
+{explanation}
+
+Write one sentence, at most 30 words, stating what this program does for a program that calls it: its purpose, and what it does with the data passed to it. Describe the service it provides, not how it is implemented internally. Begin with a verb. Do not name the program.

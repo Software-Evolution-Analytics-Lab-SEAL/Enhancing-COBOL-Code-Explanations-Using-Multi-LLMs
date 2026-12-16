@@ -1,0 +1,7 @@
+{catalog}
+
+Summarize the following COBOL code.
+
+{code}
+
+Write a single paragraph.

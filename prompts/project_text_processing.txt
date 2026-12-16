@@ -1,0 +1,11 @@
+Summarize the following COBOL project. The project is named {project_name} and contains {n_files} COBOL files.
+
+Below is an explanation of each file in the project.
+
+{file_explanations}
+
+The files call each other as follows.
+
+{dependencies}
+
+Write a single comprehensive paragraph explaining what this project does: its overall purpose, the main capabilities it provides, and how its files work together to deliver them. Say which files carry the main work and what they hand off to others. Do not list every file, and do not repeat the file explanations one by one.
